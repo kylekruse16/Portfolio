@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InvestmentProjection/InvestmentProjection.vcxproj" Id="6666e2a8-36fd-4185-ab33-c21ec8ec2191" />
+</Solution>
